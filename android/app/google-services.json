@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "248715203399",
+    "project_id": "gestordini01",
+    "storage_bucket": "gestordini01.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:248715203399:android:e142839043e8c24a2cf262",
+        "android_client_info": {
+          "package_name": "com.example.gest_ordini_v2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDACEDzUaR_5OqGTbat81x7q4T9Z48QvRA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
